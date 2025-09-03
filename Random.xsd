@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with Liquid Technologies Online Tools 1.0 (https://www.liquid-technologies.com) -->
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="root">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="fix">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="political">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="according" type="xs:string" />
+                    <xs:element name="explain" type="xs:string" />
+                    <xs:element name="check" type="xs:string" />
+                    <xs:element name="graph" type="xs:string" />
+                    <xs:element name="known" type="xs:int" />
+                    <xs:element name="tobacco" type="xs:string" />
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="water">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="twenty" type="xs:string" />
+                    <xs:element name="bet" type="xs:string" />
+                    <xs:element name="noted" type="xs:string" />
+                    <xs:element name="major" type="xs:string" />
+                    <xs:element name="radio" type="xs:decimal" />
+                    <xs:element name="fill" type="xs:string" />
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="married" type="xs:string" />
+              <xs:element name="real" type="xs:string" />
+              <xs:element name="putting" type="xs:unsignedInt" />
+              <xs:element name="post">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="object" type="xs:string" />
+                    <xs:element name="percent" type="xs:string" />
+                    <xs:element name="distant" type="xs:string" />
+                    <xs:element name="usual" type="xs:decimal" />
+                    <xs:element name="hunt" type="xs:decimal" />
+                    <xs:element name="influence" type="xs:decimal" />
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="tape" type="xs:decimal" />
+        <xs:element name="two">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="population" type="xs:string" />
+              <xs:element name="hat" type="xs:string" />
+              <xs:element name="spider">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="swing" type="xs:decimal" />
+                    <xs:element name="given" type="xs:unsignedInt" />
+                    <xs:element name="everyone" type="xs:string" />
+                    <xs:element name="mice" type="xs:string" />
+                    <xs:element name="aware" type="xs:unsignedInt" />
+                    <xs:element name="sweet" type="xs:string" />
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="knowledge" type="xs:decimal" />
+              <xs:element name="sand" type="xs:string" />
+              <xs:element name="clear" type="xs:string" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="bridge" type="xs:string" />
+        <xs:element name="loud" type="xs:string" />
+        <xs:element name="green" type="xs:decimal" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
